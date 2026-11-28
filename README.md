@@ -2,7 +2,7 @@
 
 An interactive business-intelligence dashboard built with **Streamlit** and **Plotly** to explore retail sales, profit, discount impact, and performance across regions, categories, and customer segments.
 
-🔗 **Live demo:** https://YOUR-APP-NAME.streamlit.app
+🔗 **Live demo:** https://bidm-retail-dashboard-nambcegxtexfbxhtm2kaf7.streamlit.app
 
 ## Features
 - **4 Sidebar Filters:** Order date range, Region, Category, and Customer segment (with empty-state handling).
